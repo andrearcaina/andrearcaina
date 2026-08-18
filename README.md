@@ -2,7 +2,7 @@
 
 i like building backend and dev tools, mostly in go
   
-currently learning [**database internals**](https://www.oreilly.com/library/view/database-internals/9781492040330/) and how [**distributed systems**](https://www.distributed-systems.net/index.php/books/ds4/) work             
-by messing around with raft, nats, kubernetes (minikube), and [rust](https://github.com/andrearcaina/crusty)
+currently learning **system design** and how **distributed systems** work            
+by messing around with raft, nats, docker and kubernetes (minikube)
 
-https://andrearcaina.ca
+check out my website here -> https://andrearcaina.ca
