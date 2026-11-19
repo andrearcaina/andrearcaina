@@ -1,10 +1,20 @@
-### hey, i'm andre 👋
+### `> whoami`
 
-i like building backend and dev tools, mostly in go
+i like building backend, infra, and dev tools, mostly in **go**
 
-recently been building and tinkering with a **homelab server**
+recently been doing OSS work, check out some PRs i merged: [kepler], [flux], [otel]
 
-currently learning **system design** and how **distributed systems** work            
-by messing around with raft, nats, docker and kubernetes (kind & k3s)
+also learning **rust** and networking by creating a [CLI][orbit] that acts as a DNS resolver  
+besides that, messing around with my [homelab] and created my own [database][hyperion]
 
-check out my website here -> https://andrearcaina.ca
+check out my [website] too if you're more curious
+
+[kepler]: https://github.com/sustainable-computing-io/kepler/pulls?q=is%3Apr+state%3Aclosed+author%3Aandrearcaina
+[flux]: https://github.com/fluxcd/flux2/issues/6120
+[otel]: https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr+state%3Aclosed+author%3Aandrearcaina
+
+[orbit]: https://github.com/andrearcaina/orbit
+[hyperion]: https://github.com/andrearcaina/hyperion
+[homelab]: https://andrearcaina.ca/blog/homelab
+
+[website]: https://andrearcaina.ca
